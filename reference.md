@@ -179,7 +179,8 @@ Get the last quote tick for the provided symbols.
 ```php
 $client->currencies->getQuotes(
     new CurrenciesGetQuotesRequest([
-        'symbols' => 'symbols',
+        'symbols' => 'EURUSD,GBPUSD',
+        'precision' => 4,
     ]),
 );
 ```
@@ -463,11 +464,11 @@ Get historical OHLC candles for a symbol in a selected resolution and time range
 
 ```php
 $client->currencies->getHistoricalOhlc(
-    'symbol',
+    'EURUSD',
     new CurrenciesGetHistoricalOhlcRequest([
-        'resolution' => HistoricalDataResolution::Value5->value,
-        'start' => 1,
-        'end' => 1,
+        'resolution' => HistoricalDataResolution::Value86400->value,
+        'start' => 1797206400,
+        'end' => 1797552000,
     ]),
 );
 ```
@@ -548,10 +549,10 @@ Get raw historical ticks for a symbol in a selected time range using cursor pagi
 
 ```php
 $client->currencies->getHistoricalTicks(
-    'symbol',
+    'EURUSD',
     new CurrenciesGetHistoricalTicksRequest([
-        'start' => 1,
-        'end' => 1,
+        'start' => 1797345000,
+        'end' => 1797345060,
     ]),
 );
 ```
@@ -1048,11 +1049,11 @@ Get historical OHLC candles for a symbol in a selected resolution and time range
 
 ```php
 $client->crypto->getHistoricalOhlc(
-    'symbol',
+    'BTCUSD',
     new CryptoGetHistoricalOhlcRequest([
-        'resolution' => HistoricalDataResolution::Value5->value,
-        'start' => 1,
-        'end' => 1,
+        'resolution' => HistoricalDataResolution::Value86400->value,
+        'start' => 1797206400,
+        'end' => 1797552000,
     ]),
 );
 ```
@@ -1133,10 +1134,10 @@ Get raw historical ticks for a symbol in a selected time range using cursor pagi
 
 ```php
 $client->crypto->getHistoricalTicks(
-    'symbol',
+    'BTCUSD',
     new CryptoGetHistoricalTicksRequest([
-        'start' => 1,
-        'end' => 1,
+        'start' => 1797345000,
+        'end' => 1797345060,
     ]),
 );
 ```
@@ -1227,7 +1228,8 @@ Get the last quote tick for the provided symbols.
 ```php
 $client->indices->getQuotes(
     new IndicesGetQuotesRequest([
-        'symbols' => 'symbols',
+        'symbols' => 'SP500,NAS100',
+        'precision' => 2,
     ]),
 );
 ```
@@ -1293,7 +1295,7 @@ Get the last quote tick for the provided symbol.
 ```php
 $client->indices->getQuote(
     new IndicesGetQuoteRequest([
-        'symbol' => 'DJI',
+        'symbol' => 'SP500',
         'precision' => 2,
     ]),
 );
@@ -1511,11 +1513,11 @@ Get historical OHLC candles for a symbol in a selected resolution and time range
 
 ```php
 $client->indices->getHistoricalOhlc(
-    'symbol',
+    'SP500',
     new IndicesGetHistoricalOhlcRequest([
-        'resolution' => HistoricalDataResolution::Value5->value,
-        'start' => 1,
-        'end' => 1,
+        'resolution' => HistoricalDataResolution::Value86400->value,
+        'start' => 1797206400,
+        'end' => 1797552000,
     ]),
 );
 ```
@@ -1596,10 +1598,10 @@ Get raw historical ticks for a symbol in a selected time range using cursor pagi
 
 ```php
 $client->indices->getHistoricalTicks(
-    'symbol',
+    'SP500',
     new IndicesGetHistoricalTicksRequest([
-        'start' => 1,
-        'end' => 1,
+        'start' => 1797345000,
+        'end' => 1797345060,
     ]),
 );
 ```
@@ -1690,7 +1692,8 @@ Get the last quote tick for the provided symbols.
 ```php
 $client->stocks->getQuotes(
     new StocksGetQuotesRequest([
-        'symbols' => 'symbols',
+        'symbols' => 'AAPL,MSFT',
+        'precision' => 2,
     ]),
 );
 ```
@@ -1756,7 +1759,8 @@ Get the last quote tick for the provided symbol.
 ```php
 $client->stocks->getQuote(
     new StocksGetQuoteRequest([
-        'symbol' => 'symbol',
+        'symbol' => 'AAPL',
+        'precision' => 2,
     ]),
 );
 ```
@@ -2322,11 +2326,11 @@ Get historical OHLC candles for a symbol in a selected resolution and time range
 
 ```php
 $client->stocks->getHistoricalOhlc(
-    'symbol',
+    'AAPL',
     new StocksGetHistoricalOhlcRequest([
-        'resolution' => HistoricalDataResolution::Value5->value,
-        'start' => 1,
-        'end' => 1,
+        'resolution' => HistoricalDataResolution::Value86400->value,
+        'start' => 1797206400,
+        'end' => 1797552000,
     ]),
 );
 ```
@@ -2407,10 +2411,10 @@ Get raw historical ticks for a symbol in a selected time range using cursor pagi
 
 ```php
 $client->stocks->getHistoricalTicks(
-    'symbol',
+    'AAPL',
     new StocksGetHistoricalTicksRequest([
-        'start' => 1,
-        'end' => 1,
+        'start' => 1797345000,
+        'end' => 1797345060,
     ]),
 );
 ```
@@ -2501,7 +2505,8 @@ Get the last quote tick for the provided symbols.
 ```php
 $client->commodities->getQuotes(
     new CommoditiesGetQuotesRequest([
-        'symbols' => 'symbols',
+        'symbols' => 'GOLD,BRENT',
+        'precision' => 2,
     ]),
 );
 ```
@@ -2824,11 +2829,11 @@ Get historical OHLC candles for a symbol in a selected resolution and time range
 
 ```php
 $client->commodities->getHistoricalOhlc(
-    'symbol',
+    'GOLD',
     new CommoditiesGetHistoricalOhlcRequest([
-        'resolution' => HistoricalDataResolution::Value5->value,
-        'start' => 1,
-        'end' => 1,
+        'resolution' => HistoricalDataResolution::Value86400->value,
+        'start' => 1797206400,
+        'end' => 1797552000,
     ]),
 );
 ```
@@ -2909,10 +2914,10 @@ Get raw historical ticks for a symbol in a selected time range using cursor pagi
 
 ```php
 $client->commodities->getHistoricalTicks(
-    'symbol',
+    'GOLD',
     new CommoditiesGetHistoricalTicksRequest([
-        'start' => 1,
-        'end' => 1,
+        'start' => 1797345000,
+        'end' => 1797345060,
     ]),
 );
 ```
