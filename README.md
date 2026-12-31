@@ -34,9 +34,12 @@ Want to test endpoints without writing code first? Use the [TradeWatch Interacti
 - Support channels: [https://tradewatch.io/docs/platform/support](https://tradewatch.io/docs/platform/support)
 
 ## Quick Start
-1. Create an API key in the [TradeWatch Dashboard](https://dash.tradewatch.io/register).
-2. Follow platform setup docs: [Getting started](https://tradewatch.io/docs/quickstart).
 
+1. [Create an API key](https://dash.tradewatch.io/register) and store it in the `TRADEWATCH_API_KEY` environment variable.
+2. Request a quote for `BTCUSD` and check the response before requesting historical data.
+3. For daily candles, use resolution `86400` and Unix seconds. The start is inclusive and the end is exclusive.
+
+[Try the request in API Explorer](https://dash.tradewatch.io/api-explorer) or [read the setup guide](https://tradewatch.io/docs/quickstart).
 
 ## Table of Contents
 
