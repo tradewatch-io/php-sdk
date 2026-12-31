@@ -4,7 +4,7 @@ on: [push]
 
 jobs:
   compile:
-    runs-on: [self-hosted, linux, x64]
+    runs-on: ubuntu-latest
 
     steps:
       - name: Checkout repo
@@ -28,7 +28,7 @@ jobs:
           composer analyze
 
   test:
-    runs-on: [self-hosted, linux, x64]
+    runs-on: ubuntu-latest
 
     steps:
       - name: Checkout repo
